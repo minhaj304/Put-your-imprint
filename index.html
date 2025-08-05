@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Put Your Imprint</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            background: #f9f9f9;
+            color: #333;
+            padding: 50px;
+        }
+        h1 {
+            color: #0077cc;
+        }
+        .lang-toggle {
+            margin-top: 20px;
+        }
+        button {
+            margin: 5px;
+            padding: 10px 20px;
+            border: none;
+            background-color: #0077cc;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #005fa3;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="title">Put Your Imprint</h1>
+    <p id="description">Leave your mark on the world with your unique ideas.</p>
+
+    <div class="lang-toggle">
+        <button onclick="setLanguage('en')">English</button>
+        <button onclick="setLanguage('bn')">বাংলা</button>
+    </div>
+
+    <script>
+        const texts = {
+            en: {
+                title: "Put Your Imprint",
+                description: "Leave your mark on the world with your unique ideas."
+            },
+            bn: {
+                title: "আপনার ছাপ রাখুন",
+                description: "আপনার অনন্য ধারণাগুলোর মাধ্যমে দুনিয়ায় আপনার ছাপ রেখে যান।"
+            }
+        };
+
+        function setLanguage(lang) {
+            document.getElementById("title").textContent = texts[lang].title;
+            document.getElementById("description").textContent = texts[lang].description;
+        }
+    </script>
+</body>
+</html>
